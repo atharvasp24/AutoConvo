@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Models
+*.onnx
+*.engine
+*.pt
+
+# Logs and reports
+reports/
+logs/
+outputs/
+
+# Audio
+*.wav
+*.mp3
+
+# Environment
+.venv/
+env/
