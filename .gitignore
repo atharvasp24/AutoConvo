@@ -19,3 +19,4 @@ outputs/
 # Environment
 .venv/
 env/
+cv-corpus-21.0-delta-2025-03-14/
